@@ -1,0 +1,14 @@
+C:\kevin\geometry galaxy\player.io middleware\bin\x64\Release\Example.dll
+C:\kevin\geometry galaxy\player.io middleware\bin\x64\Release\PlayerIOClient.dll
+C:\kevin\geometry galaxy\player.io middleware\bin\x64\Release\PlayerIOClient.xml
+C:\kevin\geometry galaxy\player.io middleware\obj\x64\Release\Player.IO Client Example.csproj.AssemblyReference.cache
+C:\kevin\geometry galaxy\player.io middleware\obj\x64\Release\Player.IO Client Example.csproj.CoreCompileInputs.cache
+C:\kevin\geometry galaxy\player.io middleware\obj\x64\Release\Player.I.B333643D.Up2Date
+C:\kevin\geometry galaxy\player.io middleware\obj\x64\Release\Example.dll
+C:\Users\vargas\Desktop\mmo\player.io middleware\bin\x64\Release\Example.dll
+C:\Users\vargas\Desktop\mmo\player.io middleware\bin\x64\Release\PlayerIOClient.dll
+C:\Users\vargas\Desktop\mmo\player.io middleware\bin\x64\Release\PlayerIOClient.xml
+C:\Users\vargas\Desktop\mmo\player.io middleware\obj\x64\Release\Player.IO Client Example.csproj.AssemblyReference.cache
+C:\Users\vargas\Desktop\mmo\player.io middleware\obj\x64\Release\Player.IO Client Example.csproj.CoreCompileInputs.cache
+C:\Users\vargas\Desktop\mmo\player.io middleware\obj\x64\Release\Player.I.B333643D.Up2Date
+C:\Users\vargas\Desktop\mmo\player.io middleware\obj\x64\Release\Example.dll

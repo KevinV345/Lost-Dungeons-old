@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "C:\\Users\\vargas\\Desktop\\mmo\\mmo client cross_platform\\app\\src\\main\\cpp\\allegro.cmake",
+    "C:\\Users\\vargas\\Desktop\\mmo\\mmo client cross_platform\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\vargas\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\vargas\\Desktop\\mmo\\mmo client cross_platform\\app\\.cxx\\RelWithDebInfo\\1g5d115f\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\vargas\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\vargas\\Desktop\\mmo\\mmo client cross_platform\\app\\.cxx\\RelWithDebInfo\\1g5d115f\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "native-lib::@6890427a1f51a3e7e1df": {
+      "artifactName": "native-lib",
+      "abi": "x86",
+      "output": "C:\\Users\\vargas\\Desktop\\mmo\\mmo client cross_platform\\app\\build\\intermediates\\cxx\\RelWithDebInfo\\1g5d115f\\obj\\x86\\libnative-lib.so",
+      "runtimeFiles": []
+    }
+  }
+}

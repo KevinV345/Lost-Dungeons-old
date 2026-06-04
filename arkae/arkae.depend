@@ -1,0 +1,65 @@
+# depslib dependency file v1.0
+1684268223 source:c:\users\varga\escritorio\arkae\main.cpp
+	"arkae/arkae.h"
+
+1678999818 c:\users\varga\escritorio\arkae\string_functions.h
+
+1679162067 c:\users\varga\escritorio\arkae\var.h
+
+1678984905 c:\users\varga\escritorio\arkae\scope.h
+
+1679164780 c:\users\varga\escritorio\arkae\expresion.h
+
+1679161852 c:\users\varga\escritorio\arkae\function.h
+	"expresion.h"
+
+1679165081 c:\users\varga\escritorio\arkae\compiler.h
+
+1679162115 c:\users\varga\escritorio\arkae\c_functions.h
+
+1686243322 c:\users\varga\escritorio\arkae\arkae\arkae.h
+	<iostream>
+	<fstream>
+	<string>
+	<string.h>
+	<sstream>
+	<windows.h>
+	<memory>
+	<map>
+	<vector>
+	<algorithm>
+	<functional>
+	<ctime>
+	"color.h"
+	"string_functions.h"
+	"var.h"
+	"scope.h"
+	"function.h"
+	"compiler.h"
+	"c_functions.h"
+	"allegro_functions.h"
+
+1682701892 c:\users\varga\escritorio\arkae\arkae\string_functions.h
+
+1686243322 c:\users\varga\escritorio\arkae\arkae\var.h
+
+1678984905 c:\users\varga\escritorio\arkae\arkae\scope.h
+
+1686243322 c:\users\varga\escritorio\arkae\arkae\function.h
+	"expresion.h"
+
+1683730173 c:\users\varga\escritorio\arkae\arkae\expresion.h
+
+1682701724 c:\users\varga\escritorio\arkae\arkae\compiler.h
+
+1686243322 c:\users\varga\escritorio\arkae\arkae\c_functions.h
+
+1682707783 c:\users\varga\escritorio\arkae\arkae\allegro_functions.h
+	<allegro5/allegro5.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_color.h>
+
+1660664063 c:\users\varga\escritorio\arkae\arkae\color.h
+	<iostream>
+	<windows.h>
+

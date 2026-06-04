@@ -1,0 +1,145 @@
+Connected to PlayerIO as: simplehola
+cual es el nombre del mapa a subir
+mapa1
+Unhandled exception. PlayerIOClient.PlayerIOError: Error communicating with Player.IO WebService: <!DOCTYPE html>
+<html lang="en">
+        <head>
+                <title>Unexpected error occured - PlayerIO</title>
+                <meta name="description" content="Build online games faster" />
+                <meta name="keywords" content="multiplayer,flash socket server,multiplayer sdk,game developer tools,flash game developer" />
+                <!--[if IE]><script src="/generate-asset/637993715879560748/File/M/JS/html5-iesupport.4ATguk2z8iXxq8TL7YMjjg.js"></script><![endif]-->
+
+                <link href='https://fonts.googleapis.com/css?family=Raleway:400|Roboto+Slab:700' rel='stylesheet' type='text/css'>
+                <script src="/generate-asset/637993715879560748/Filemainjs.IUwY2lyryUCedQHCFs_8lw"></script>
+                <link rel="stylesheet" href="/generate-asset/637993715879560748/Filemaincss.IUwY2lyryUCedQHCFs_8lw" />
+
+
+        </head>
+        <body>
+                <div class="nonfooter">
+
+
+<header>
+        <div class="page">
+                <hgroup>
+                        <h1><a href="/">PlayerIO</a></h1>
+                        <h2>The fastest way to build online games without breaking a sweat.</h2>
+                </hgroup>
+                <nav>
+                        <ul>
+                                <li class="">
+                                        <a href="#" class="dropdownlink" data-dropdown="mygamesdropdown">My Games<span class="dropdownindicator"></span></a><span class="selecteditem"></span>
+                                        <nav class="dropdown nogames" id="mygamesdropdown">
+
+                                                <a href="/register" class="newgame">+ Register to create a game</a>
+
+                                                <div class="sourcearrow"></div>
+                                        </nav>
+                                </li>
+                                <li class=""><a href="/documentation/">Documentation</a><span class="selecteditem"></span></li>
+                                <li class=""><a href="/forum/">Forum</a></li>
+                                <li class=""><a href="/pricing">Plans</a></li>
+                                <li class=""><a href="/news/">News</a></li>
+                                <li class=""><a href="/download/">SDK</a></li>
+                        </ul>
+                </nav>
+                <div id="accountinfo">
+
+                                <a href="/register">Sign Up</a> |
+                                <a href="/login">Sign In</a>
+
+                </div>
+        </div>
+</header>
+
+<div class="focuscontainer">
+        <div class="focus">
+                <h1>An unexpected error occurred.</h1>
+                <p>We encounted an unexpected error while trying to process your request. The details of the error has been logged, so we can get it fixed as fast as possible.</p>
+                <p>In the meantime, please try again, sometimes these things are highly temporary.</p>
+                <p>Sorry for the inconvenience.</p>
+                <p style="margin-bottom:0px;color:lightgray;">Reference code: 37856722</p>
+        </div>
+</div>
+
+                        <div style="clear:both"></div>
+                </div>
+
+<footer>
+        <div class="footertop">
+                <div class="page">
+                        <div class="footercol">
+                                <h4>About</h4>
+                                <p>PlayerIO provides backend services for online games, making it possible to build large complex games without having to operate any servers yourself. We support hundreds of millions of players across thousands of games.</p>
+                                <p>If you're building a game, you should check us out.</p>
+                        </div>
+
+                        <div class="footercol">
+                                <h4>Getting Started</h4>
+                                <p>The Software Development Kit download contains everything you need to get started:</p>
+                                <ul>
+                                        <li>ActionScript 3 Client Library</li>
+                                        <li>Unity3D Client Library</li>
+                                        <li>C# Client Library</li>
+                                        <li>Android Client Library</li>
+                                        <li>IOS Client Library</li>
+                                        <li>Multiplayer Development Server</li>
+                                </ul>
+                                <a href="/download/PlayerIO%20SDK.zip" class="footersdkbutton">
+                                        Download SDK
+                                </a>
+                        </div>
+                        <div class="footercol featurelist">
+                                <h4>Features</h4>
+                                <a href="/documentation/services/achievements">Achievements</a>
+                                <a href="/documentation/services/authentication">Authentication</a>
+                                <a href="/documentation/services/bigdb">BigDB</a>
+                                <a href="/documentation/services/errorlog">Errorlog</a>
+                                <a href="/documentation/services/gamefs">GameFS</a>
+                                <a href="/documentation/services/gamerequests">GameRequests</a>
+                                <a href="/documentation/services/multiplayer">Multiplayer</a>
+                                <a href="/documentation/services/notifications">Notifications</a>
+                                <a href="/documentation/services/payvault">PayVault</a>
+                                <a href="/documentation/services/playerinsight">PlayerInsight</a>
+                                <a href="/documentation/services/sitebox">Sitebox</a>
+                                <a href="/documentation/publishingnetwork/">Publishing Network</a>
+                        </div>
+                        <div class="footercol">
+                                <h4>Latest News</h4>
+
+                                <b><a href="/news/22-new-feature-leaderboards">New Feature: Leaderboards</a></b><p>PlayerIO now supports real-time high-score and ranking lists for your game.</p><b><a href="/news/21-new-feature-bans-and-domain-whitelist">New Feature: Bans and Domain Whitelist</a></b><p>You can now ban users by IP address or userid, and whitelist domains your game can connect from.</p><b><a href="/news/20-multiplayer-clusters-in-different-geographical-locations">Multiplayer Clusters in different geographical locations</a></b><p>PlayerIO now supports Cluster selection, which in turn enables you to spread multiplayer users geographically.</p>
+                        </div>
+                        <div style="clear:both"></div>
+                </div>
+        </div>
+        <div class="footerend">
+                <div class="page">
+                        <a href="mailto:hello@playerio.com">hello@playerio.com</a>
+                        <div class="rightfooter">
+                                <a href="https://playsian.com">Playsian</a>
+                                <a href="/status">Service Status</a>
+                                <a href="/privacypolicy">Privacy Policy</a>
+                                <a href="/termsofservice">Terms of Service</a>
+                                &copy; The Games Platform Company ApS
+                        </div>
+                </div>
+        </div>
+        <script>
+          (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+          (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+          m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+          })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+          ga('create', 'UA-92600566-2', 'auto');
+          ga('send', 'pageview');
+        </script>
+</footer>
+                <div class="bodyend"></div>
+        </body>
+</html>
+
+   at PlayerIOClient.Internal.identifier98.saveChanges(Boolean useOptimisticLocks, Boolean fullOverwrite, Boolean createIfMissing, DatabaseObject[] objects, Boolean callAsync, Callback successCallback, Callback`1 errorCallback)
+   at PlayerIOClient.Internal.identifier98.DoSaveChanges(Boolean useOptimisticLocks, Boolean fullOverwrite, Boolean createIfMissing, DatabaseObject[] objects)
+   at PlayerIOClient.BigDB.InternalDoSaveChanges(Boolean useOptimisticLocks, Boolean fullOverwrite, Boolean createIfMissing, DatabaseObject[] objects)
+   at PlayerIOClient.DatabaseObject.Save(Boolean useOptimisticLock, Boolean fullOverwrite)
+   at PlayerIOClient.DatabaseObject.Save()
+   at Player.IO_Client_Example.Program.Main(String[] args) in C:\Users\DELL\Desktop\sube mapa\PlayerIO Client Example\Program.cs:line 55

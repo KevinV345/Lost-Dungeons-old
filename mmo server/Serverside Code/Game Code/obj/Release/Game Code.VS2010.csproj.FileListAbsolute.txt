@@ -1,0 +1,2 @@
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Release\Game Code.VS2010.csproj.AssemblyReference.cache
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Release\Game Code.VS2010.csproj.CoreCompileInputs.cache

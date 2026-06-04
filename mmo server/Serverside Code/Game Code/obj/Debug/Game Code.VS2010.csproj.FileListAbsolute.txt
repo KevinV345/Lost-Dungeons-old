@@ -1,0 +1,68 @@
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\bin\Debug\Player.IO GameLibrary.xml
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CopyComplete
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\DELL\Desktop\dll\NewGame\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\bin\Debug\Player.IO GameLibrary.xml
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CopyComplete
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\DELL\Desktop\pro mmo\server\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CopyComplete
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\DELL\Desktop\server\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CopyComplete
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\DELL\Desktop\mmo server\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CopyComplete
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\DELL\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\varga\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csprojResolveAssemblyReference.cache
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.AssemblyReference.cache
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CoreCompileInputs.cache
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csproj.CopyComplete
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\varga\OneDrive\Escritorio\LD\mmo server\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\varga\OneDrive\Escritorio\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\varga\OneDrive\Escritorio\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\varga\OneDrive\Escritorio\mmo\mmo server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\varga\OneDrive\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\varga\OneDrive\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.pdb
+C:\Users\varga\OneDrive\Escritorio\mmo\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csprojResolveAssemblyReference.cache
+C:\Users\vargas\Desktop\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.dll
+C:\Users\vargas\Desktop\mmo\mmo server\Serverside Code\Game Code\bin\Debug\newGame.pdb
+C:\Users\vargas\Desktop\mmo\mmo server\Serverside Code\Game Code\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\vargas\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\Game Code.VS2010.csprojResolveAssemblyReference.cache
+C:\Users\vargas\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.dll
+C:\Users\vargas\Desktop\mmo\mmo server\Serverside Code\Game Code\obj\Debug\newGame.pdb

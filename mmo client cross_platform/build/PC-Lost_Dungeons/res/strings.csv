@@ -1,0 +1,294 @@
+key;ingles;espa~ol;portugues
+item_0;bow;arco;arco
+item_1;iron bow;arco de hierro;arco de ferro
+item_2;minotaur bow;arco de minotauro;arco de minotauro
+item_3;copper bow;arco de cobre;arco de cobre
+item_4;golden bow;arco de oro;arco de ouro
+item_5;cactus bow;arco de cactus;arco de cacto
+item_6;fire bow;arco de fuego;arco de fogo
+item_7;ice bow;arco de hielo;arco de gelo
+item_8;acid bow;arco de acido;arco de acido
+item_9;electric bow;arco electrico;arco eletrico
+item_10;wooden stick;palo;graveto
+item_11;iron sword;espada de hierro;espada de ferro
+item_12;axe;hacha;machado
+item_13;copper sword;espada de cobre;espada de cobre
+item_14;golden sword;espada de oro;espada de ouro
+item_15;cactus sword;espada de cactus;espada de cacto
+item_16;fire sword;espada de fuego;espada de fogo
+item_17;ice sword;espada de hielo;espada de gelo
+item_18;acid sword;espada de acido;espada de acido
+item_19;electric sword;espada electrica;espada eletrica
+item_20;wooden shield;escudo de madera;escudo de madeira
+item_21;iron shield;escudo de hierro;escudo de ferro
+item_22;minotaur shield;escudo minotauro;escudo minotauro
+item_23;copper shield;escudo de cobre;escudo de cobre
+item_24;golden shield;escudo de oro;escudo de ouro
+item_25;cactus shield;escudo de cactus;escudo de cacto
+item_26;fire shield;escudo de fuego;escudo de fogo
+item_27;ice shield;escudo de hielo;escudo de gelo
+item_28;acid shield;escudo de acido;escudo de acido
+item_29;electric shield;escudo electrico;escudo eletrico
+item_30;leather helmet;casco de cuero;capacete de couro
+item_31;iron helmet;casco de hierro;capacete de ferro
+item_32;minotaur helmet;casco minotauro;capacete minotauro
+item_33;copper helmet;casco de cobre;capacete de cobre
+item_34;golden helmet;casco de oro;capacete de ouro
+item_35;cactus helmet;casco de cactus;capacete de cacto
+item_36;fire helmet;casco de fuego;capacete de fogo
+item_37;ice helmet;casco de hielo;capacete de gelo
+item_38;acid helmet;casco de acido;capacete de acido
+item_39;electric helmet;casco electrico;capacete eletrico
+item_40;leather armor;armadura de cuero;armadura de couro
+item_41;iron armor;armadura de hierro;armadura de ferro
+item_42;minotaur armor;armadura minotauro;armadura minotauro
+item_43;copper armor;armadura de cobre;armadura de cobre
+item_44;golden armor;armadura de oro;armadura de ouro
+item_45;cactus armor;armadura de cactus;armadura de cacto
+item_46;fire armor;armadura de fuego;armadura de fogo
+item_47;ice armor;armadura de hielo;armadura de gelo
+item_48;acid armor;armadura de acido;armadura de acido
+item_49;electric armor;armadura electrica;armadura eletrica
+item_50;arrow;flecha;flecha
+item_51;life potion;pocion de vida;elixir de vida
+item_52;mana potion;pocion de mana;elixir de mana
+item_53;flowers;flores;flores
+item_54;mount: Lava Turtle;montura de tortuga de lava;sela de tartaruga de lava
+item_55;spider web;telara~a;teia de aranha
+item_56;poison;veneno;veneno
+item_57;ancient Brick;ladrillo antiguo;tijolo antiguo
+item_58;relic;reliquia;reliquia
+item_59;.;.;.
+item_60;.;.;.
+item_61;.;.;.
+item_62;.;.;.
+item_63;spinning swords;espadas giratorias;espadas giratorias
+item_64;fireball;bola de fuego;bola de fogo
+item_65;turret;torreta;torre de artilharia
+item_66;gold;oro;ouro
+item_67;teleportation;teletransportacion;teleporte
+item_68;mine;mina;mina
+item_69;poison darts;dardos venenosos;dardos envenenados
+item_70;inverting force field;campo de fuerza inversor;campo de for√ßa refletor
+item_71;force field;campo de fuerza;campo de for√ßa
+item_72;healing force field;campo de fuerza curador;campo de for√ßa de cura
+item_73;chasing arrows;flechas perseguidoras;flechas perseguidoras
+item_74;cure;curacion;cura
+item_75;fire zone;zona de fuego;zona de fogo
+item_76;dragon egg;huevo de dragon;ovo de drag√£o
+item_77;intergalactic transmitter;transmisor intergalactico;transmissor intergalactico
+item_78;hammer;martillo;martelo
+item_79;laser;laser;laser
+item_80;repeater crossbow;repetidora;besta repetidora
+item_81;crossbow;ballesta;besta
+item_82;spear;lanza;lanÁa
+item_83;mace;maza;maÁ„
+item_d_0;level 1 bow.;arco nivel 1.;arco lvl 1.
+item_d_1;level 2 bow.;arco nivel 2.;arco lvl 2.
+item_d_2;level 3 bow.;arco nivel 3.;arco lvl 3.
+item_d_3;level 4 bow.;arco nivel 4.;arco lvl 4.
+item_d_4;level 5 bow.;arco nivel 5.;arco lvl 5.
+item_d_5;level 6 bow.\ngenerates 20% spikes;arco nivel 6.\ngenera un 20% de espinas;arco lvl 6.\ngera um 20% de espinhos
+item_d_6;level 7 bow.\nsets enemies on fire;arco nivel 7.\nincendia a los enemigos;arco lvl 7.\nincendeia os inimigos
+item_d_7;level 8 bow.\nfreezes enemies;arco nivel 8.\ncongela a los enemigos;arco lvl 8.\ncongela os inimigos
+item_d_8;level 9 arc.\ncauses acid;arco nivel 9.\ncausa acido;arco lvl 9.\ncausa acido
+item_d_9;level 10 bow.\n33% chance to cause electricity;arco nivel 10.\n33% de probabilidad de causar electricidad;arco lvl 10.\n33% de chance de eletrocutar
+item_d_10;level 1 sword.;palo nivel 1.;graveto lvl 1.
+item_d_11;level 2 sword.;espada nivel 2.;espada lvl 2.
+item_d_12;level 3 axe.;hacha nivel 3.;machado lvl 3.
+item_d_13;level 4 sword.;espada nivel 4.;espada lvl 4.
+item_d_14;level 5 sword.;espada nivel 5.;espada lvl 5.
+item_d_15;level 6 sword.\ngenerates 20% spikes;espada nivel 6.\ngenera un 20% de espinas;espada lvl 6.\ngera um 20% de espinhos
+item_d_16;level 7 sword.\nsets enemies on fire;espada nivel 7.\nincendia a los enemigos;espada lvl 6.\nincendeia os inimigos
+item_d_17;level 8 sword.\nfreezes enemies;espada nivel 8.\ncongela a los enemigos;espada lvl 8.\ncongela os inimigos
+item_d_18;level 9 sword.\ncauses acid;espada nivel 9.\ncausa acido;espada lvl 9.\ncausa acido
+item_d_19;level 10 sword.\n33% chance to cause electricity;espada nivel 10.\n33% de probabilidad de causar electricidad;espada lvl 10.\n33% de chance de eletrocutar
+item_d_20;shield level 1.;escudo nivel 1.;escudo lvl 1.
+item_d_21;shield level 2.;escudo nivel 2.;escudo lvl 2.
+item_d_22;shield level 3.;escudo nivel 3.;escudo lvl 3.
+item_d_23;shield level 4.;escudo nivel 4.;escudo lvl 4.
+item_d_24;shield level 5.;escudo nivel 5.;escudo lvl 5.
+item_d_25;shield level 6.\ngenerates 20% spikes;escudo nivel 6.\ngenera un 20% de espinas;escudo lvl 6.\ngera um 20% de espinhos
+item_d_26;shield level 7.;escudo nivel 7.;escudo lvl 7.
+item_d_27;shield level 8.;escudo nivel 8.;escudo lvl 8.
+item_d_28;shield level 9.;escudo nivel 9.;escudo lvl 9.
+item_d_29;shield level 10.;escudo nivel 10.;escudo lvl 10.
+item_d_30;helmet level 1.;casco nivel 1.;capacete lvl 1.
+item_d_31;helmet level 2.;casco nivel 2.;capacete lvl 2.
+item_d_32;helmet level 3.;casco nivel 3.;capacete lvl 3.
+item_d_33;helmet level 4.;casco nivel 4.;capacete lvl 4.
+item_d_34;helmet level 5.;casco nivel 5.;capacete lvl 5.
+item_d_35;helmet level 6.\ngenerates 20% spikes;casco nivel 6.\ngenera un 20% de espinas;capacete lvl 6.\ngera um 20% de espinhos
+item_d_36;helmet level 7.;casco nivel 7.;capacete lvl 7.
+item_d_37;helmet level 8.;casco nivel 8.;capacete lvl 8.
+item_d_38;helmet level 9.;casco nivel 9.;capacete lvl 9.
+item_d_39;helmet level 10.;casco nivel 10.;capacete lvl 10.
+item_d_40;armor level 1;armadura nivel 1;armadura lvl 1
+item_d_41;armor level 2;armadura nivel 2;armadura lvl 2
+item_d_42;armor level 3;armadura nivel 3;armadura lvl 3
+item_d_43;armor level 4;armadura nivel 4;armadura lvl 4
+item_d_44;armor level 5;armadura nivel 5;armadura lvl 5
+item_d_45;armor level 6.\ngenerates 20% spikes;armadura nivel 6.\ngenera un 20% de espinas;armadura lvl 6.\ngera um 20% de espinhos
+item_d_46;armor level 7;armadura nivel 7;armadura lvl 7
+item_d_47;armor level 8;armadura nivel 8;armadura lvl 8
+item_d_48;armor level 9;armadura nivel 9;armadura lvl 9
+item_d_49;armor level 10;armadura nivel 10;armadura lvl 10
+item_d_50;projectiles used by ranged weapons;proyectiles usados por las armas a distancia;proj\8teis usados ‚?<‚?<por armas de longo alcance
+item_d_51;heals 10 hp;cura 10 ps;cura 1 ps
+item_d_52;heals 10 mp;cura 10 mp;cura 10 mp
+item_d_53;these flowers can heal a horse.;estas flores pueden curar un caballo;estas flores podem curar um cavalo
+item_d_54;summons a friendly lava turtle.;invoca a una tortuga de lava amistosa;invoca uma tartaruga de lava amig·vel
+item_d_55;a light but sturdy fiber.;una fibra ligera pero resistente;uma fibra leve mas resistente
+item_d_56;venom extracted from a snake.;veneno extraido de una serpiente;veneno extraÌdo de uma cobra
+item_d_57;brick with ancient inscriptions found in ruins.;ladrillo con inscripciones antiguas encontrado en las ruinas;tijolo com inscriÁıes antigas encontrado nas ruinas
+item_d_58;a golden cup made by the ancient inhabitants of the pyramids.;una copa de oro hecha por los antiguos habitantes de las piramides;uma taÁa de ouro feita pelos antigos habitantes das pir‚mides
+item_d_59;.;.;.
+item_d_60;.;.;.
+item_d_61;.;.;.
+item_d_62;.;.;.
+item_d_63;summons 4 swords that spin around the user, dealing damage to nearby enemies.\ncosts 1 mp per use;invoca 4 espadas que giran alrededor del usuario y causan da~o a los enemigos cercanos.\ncuesta 1 mp por uso;invoca 4 espadas que giram ao redor do usuario, causando dano aos inimigos proximos.
+item_d_64;summons a fireball towards the nearest enemy, setting it on fire.\ncosts 2 mp per use;invoca una bola de fuego hacia el enemigo mas cercano, incendiandolo.\ncuesta 2 mp por uso;invoca uma bola de fogo em dire\0\6o ao inimigo mais proximo, incendiando-o.
+item_d_65;summons a turret that attacks the nearest enemies, you can put a maximum of 3.\ncosts 2 mp per use;invoca una torreta que ataca a los enemigos mas cercanos, puedes poner un maximo de 3.\ncuesta 2 mp por uso;invoca uma torre que ataca os inimigos mais proximos, voc\2 pode colocar no maximo 3
+item_d_66;medium of exchange;medio de intercambio;moeda de troca
+item_d_67;teleports user to chosen location.\ncosts 1 mp per use;teletransporta al usuario a la ubicacion eligida.\ncuesta 1 mp por uso;teleporta o usuario para o local escolhido..\ncusta 1 mp por uso
+item_d_68;summons a device that explodes on contact with an enemy, you can put a maximum of 3.\ncosts 1 mp per use;invoca un dispositivo que explota al entrar en contacto con un enemigo, puedes poner un maximo de 3.\ncuesta 1 mp por uso;invoca um dispositivo que explode ao entrar em contato com um inimigo, voc\2 pode colocar no maximo 3.\ncusta 1 mp por uso
+item_d_69;summons 3 poison darts that seek out the 3 closest enemies, giving them an acid effect.\ncosts 3 mp per use;invoca 3 dardos venenosos que buscan a los 3 enemigos mas cercanos, dandoles un efecto de acido.\ncuesta 3 mp por uso;invoca 3 dardos envenenados que perseguem os 3 inimigos mais proximos, dando um efeito acido aos atingidos.\ncusta 3 mp por uso
+item_d_70;generates a force field that strikes back at your enemies.\ncosts 4 mp per use;genera un campo de fuerza que hace que se devuelvan los golpes a tus enemigos.\ncuesta 4 mp por uso;gera um campo de for\0a que reflete os ataques aos seus inimigos.\ncusta 4 mp por uso
+item_d_71;generates a force field around the user.\ncosts 2 mp per use;genera un campo de fuerza alrededor del usuario.\ncuesta 2 mp por uso;gera um campo de for\0a al redor do usuario que bloqueia o dano recebido.\ncusta 2 mp por uso
+item_d_72;generates a force field that heals you when hit.\ncosts 4 mp per use;genera un campo de fuerza que te cura cuando recibes un golpe.\ncuesta 4 mp por uso;gera um campo de for\0a que te cura quando for atingido por ataques.\ncusta 4 mp por uso
+item_d_73;summons 3 arrows that seek out the 3 closest enemies.\ncosts 1 mp per use;invoca 3 flechas que buscan a los 3 enemigos mas cercanos.\ncuesta 1 mp por uso;invoca 3 flechas que perseguem os 3 inimgos mais proximos.\ncusta 1 mp por uso
+item_d_74;generates a periodic healing effect on the user.\ncosts 2 mp per use;genera un efecto de curacion periodica en el usuario.\ncuesta 2 mp por uso;gera um efeito de cura periodica no usuario.\ncusta 2 mp por uso
+item_d_75;summons a zone of fire that, after 1 second, will deal damage and set your enemies on fire.\ncosts 6 mp per use;invoca a una zona de fuego que, despues de 1 segundo, hara da~o e incendiara a tus enemigos.\ncuesta 6 mp por uso;invoca uma zona de fogo que, depois de um segundo, causa dano e incendeia seus inimigos.\ncusta 6 mp por uso
+item_d_76;summons a dragon to accompany you in battle.\ncosts 6 mp per use;invoca a un dragon que te acompa~ara en la batalla.\ncuesta 6 mp por uso;invoca um drag\6o que te acompanha na batalha.\ncusta 6 mp por uso
+item_d_77;summons a UFO to accompany you in battle.\ncosts 6 mp per use;invoca a un ovni que te acompa~ara en la batalla.\ncuesta 6 mp por uso;invoca um ovni que te acompanha na batalha.\ncusta 6 mp por uso
+item_d_78;level 5 hammer, does area of effect damage on hit;martillo nivel 5, golpea el piso y tiene da~o de area;martelo lvl 5, golpeia o ch„o e causa dano em ·rea
+item_d_79;level 5 laser;laser nivel 5;laser lvl 5
+item_d_80;level 5 repeater crossbow;repetidora nivel 5;besta repetidora lvl 5
+item_d_81;level 5 crossbow;ballesta nivel 5;besta lvl 5
+item_d_82;level 5 spear;lanza nivel 5;lanÁa lvl 5
+item_d_83;level 5 mace;maza nivel 5;martelo de guerra lvl 5
+item_vendido;sold;vendido;vendido
+item_comprado;bought;comprado;comprado
+no gold;insufficient gold;oro insuficiente;ouro insuficiente
+inventario lleno;full inventory;inventario lleno;inventario lotado
+invite_team_es_lider;he is already the leader of a team;el ya es lider de un equipo;ele ja \8 lider de um time
+invite_team_muchos;many members in your team;muchos miembros en tu equipo;muitos membros na sua equipe
+conectando;connecting;conectando;conectando
+cargando musica;load music;cargando musica;carregando musica
+cargando sonidos;load sounds;cargando sonidos;carregando sons
+eliminar;defeat;derrotar;derrotar
+buscar;look for;buscar;procure por
+cargando;loading;cargando;carregando
+boton_config_skin;skin;apariencia;skin
+boton_config_cerrar;log out;cerrar sesion;deslogar
+boton_ver_misiones;quests;misiones;miss\oes
+boton_chat_player;chat;conversar;chat
+boton_team_player;invite team;invitar a equipo;convidar para a equipe
+boton_friend_player;favorite;favorito;favorito
+cantidad_a_dropear;amount;cantidad;quantidade
+chat_input;message;mensaje;mensagem
+chat_input_a_quien;to;para;para
+boton_aceptar_team;accept;aceptar;aceitar
+boton_rechazar_team;reject;rechazar;rejeitar
+boton_item_detail_unequip;unequip;desequipar;desequipar
+boton_cambia_server;server;servidor;servidor
+mostrar armadura;show armor;mostrar armadura;mostrar armadura
+si;yes;si;sim
+no;not;no;n\6o
+boton_config_apuntar_auto;auto attack;ataque automatico;ataque automatico
+boton_config_apuntar_joy;aim with joystick;apuntar con joystick;apontar com joystick
+boton_config_camara;soft camera;camara suave;camera suave
+boton_nombre_team;invites you to their team;te invita a su equipo;convidou voc\2 para sua equipe
+boton_dejar_team;leave [player] team;salir del equipo de [player];sair do time de [player]
+nivel;level;nivel;lvl
+xp total;total xp;xp total;xp total
+xp para subir de nivel;xp to level up;xp para subir de nivel;xp para subir de lvl
+vida maxima;maximum life;vida maxima;vida maxima
+mana maximo;maximum mana;mana maximo;mana maximo
+herreropiedras;I can help you empowering your weapon with elemental stones;puedo ayudarte a imbuir piedras elementales en un arma;posso ajud·-lo a imbuir pedras elementares em uma arma
+info_herrero_piedras;choose the weapon to empower;escoge el arma a imbuir;escolha a arma para imbuir
+info_herrero_piedras2;choose the elemental stone;escoge la piedra;escolha a pedra
+imbuir;empower;imbuir;imbuir
+cancelar;cancel;cancelar;cancelar
+comprar;buy;comprar;comprar
+monedas;coins;monedas;moedas
+vender;sell;vender;vender
+tirar;drop;tirar;largar
+npc_store;how can I help you?;en que puedo ayudarte?;em que posso ajud·-lo?
+artesano;craftsman;artesano;artes„o
+herrero;blacksmith;herrero;ferreiro
+alquimista;alchemist;alquimista;alquimista
+maestro;teacher;maestro;mestre
+jose;jose;jose;jose
+joven;junior;junior;junior
+roberto;roberto;roberto;roberto
+granjero;farmer;granjero;fazendeiro
+cofre_vacio1;it's empty;esta vacio;est· vazÌo
+cofre_vacio2;lots of people come around here, makes sense there is nothing left;mucha gente pasa por aqui, es logico que no haya nada;muita gente passa por aqui, È lÛgico que n„o h· nada
+letrero_mapa1_5248_1728;leaving town;saliendo del pueblo;saindo da cidade
+letrero_mapa1_1088_1728;entering town;entrando al pueblo;entrando na cidade
+letrero_mapa1_2816_3328;entering slime cave;entrando a la cueva slime;entrando na caverna slime
+telefono_no_disponible;the number you are trying to reach is not available;el numero marcado no esta disponible;o n˙mero discado n„o est· disponÌvel
+conver_telefono_123;cops can't do nothing if you don't talk to them;la policia no puede hacer nada si nos nos hablas;a polÌcia n„o pode fazer nada se vocÍ n„o falar conosco
+letrero_tutorial_8064_4672;not yet;aun no;ainda n„o
+misionpescador;I used to go fishing by the lake, but when the long-legged fish started appearing, I had to stop. If you kill 20 of those, I'll be able to return fishing;Me gusta pescar, pero cuando salieron esos peces con patas ya no pude ir al lago, si te desases de 20 estare mas tranquilo.;Gosto de pescar, mas quando esses peixes com patas saÌram do lago eu n„o pude voltar, se zcabar com 20 deles ficarei mais tranquilo.
+misionpescador_active(1);Fishing is my hobby and my job;Pescar es mi pasatiempo, y tambien mi profesion ;Pescar È meu hobby, e tambÈm minha profiss„o
+misionpescador_active(2);I hope you are not the one that get's captured;Espero que no seas tu quien sea pescado ;Espero que n„o seja vocÍ quem seja fisgado
+misionpescador_solved;Thanks, I knew you were a good fisherman;Gracias, yo sabÌa que serias buen pescador;Obrigado, eu sabia que vocÍ seria um bom pescador
+misionpescador_end;Thanks for helping me, I'll be able to get back to fishing ;Gracias por ayudarme, ya puedo estar mas tranquilo ;Obrigado por me ajudar, agora posso ficar mais calmo
+pescador;fisherman;pescador;pescador
+criador;horse breeder;criador de caballos;Criador de cavalos
+misionCaballo;my favorite horse is really sick, I've heard that there is a medicine based on a rare flower that grows on this island, it is different from any other flower around here. Bring that flower to me and I'll compensate you. ;mi caballo favorito esta muy enfermo, se que existe un remedio que podria ponerlo mejor, se trata de una flor muy llamativa, es diferente a todas las que vez por aqui, si me la consigues, te ayudare a encontrar una mejor manera de transportarte.;Meu cavalo preferido est· muito doente, sei que existe um remÈdio que pode fazer ele melhorar, È uma flor muito chamativa, È diferente de todas as que vocÍ vÍ por aqui, se vocÍ conseguir para mim, eu te ajudo a encontrar uma maneira melhor de se transportar.
+misionCaballo_active;have you seen the flower?;has visto la flor?;vocÍ viu a flor?
+misionCaballo_solved;thank's, now I'll be able to cure my horse, as I promised, with this you'll be able to summon a horse to help you traveling around the islands.;gracias, seguro que mi caballo se recompone con esto, como te prometi, esta montura puede invocar un caballo que te ayudara a moverte mejor por estas tierras, tal vez te resulte incomodo no poder pelear a corta distancia, pero te dara velocidad.;Obrigado, tenho certeza que meu cavalo vai se recuperar com isso, como prometi, essa montaria pode invocar um cavalo que vai te ajudar a se movimentar melhor por essas terras, pode ser desconfort·vel para vocÍ n„o conseguir lutar de perto, mas isso lhe dar· velocidade.
+misionCaballo_end;I can't imagine my life without my dear horse;no me imagino la vida sin mi caballo;N„o consigo imaginar a vida sem meu cavalo
+misionAventurero;I've always wanted to be and adventurer, however I lack the equipmento to go beyond the town walls. Fortunately there is a swordsmith passing the cave that sells equipment for adventurers, if you bring me some of that I'll give you more than what they cost.;siempre he querido ser un aventurero, pero nunca he podido tener un buen equipamiento para serlo, pasando la cueva hay un herrero que vende cosas utiles paras las aventuras, como cascos, armaduras, escudos, espadas y arcos, si me traes esas cosas, te pagare mas de lo que cuestan.;Sempre quis ser um aventureiro, mas nunca consegui ter bons equipamentos para isso. Depois da caverna tem um ferreiro que vende coisas ˙teis para aventuras, como capacetes, armaduras, escudos, espadas e arcos, se vocÍ me trouxer essas coisas, eu pagarei mais do que custam.
+misionAventurero_active;I'm really looking forward for that equipment.;estoy ansioso por tener ese equipamiento.;Estou ansioso para ter esse equipamento.
+misionAventurero_solved;thank's to you, I'll be able to fulfill my dream, here is your payment;muchas gracias, como dije aqui esta tu pago, ahora ya puedo participar en todo tipo de aventuras.;Muito obrigado, aqui est· o seu pagamento, agora posso participar de todo tipo de aventuras.
+misionAventurero_end;I'll equip it later;mas al rato me la pongo la armadura XD.;daqui a pouco vou vestir a armadura
+misionGranjero;I haven't been able to work on my farm since the monsters started appearing, kill 15 of them and I'll pay you some gold;no he podido trabajar en la cosecha con tranquilidad desde que esos munstruos empezaron a aparecer, te pagare por eliminar 15 de ellos;N„o tenho conseguido trabalhar na colheita em paz desde que aqueles monstros comeÁaram a aparecer, pagarei para vocÍ eliminar 15 deles.
+misionGranjero_active;Did you killed the 15 already?;aun no has eliminado los 15;vocÍ ainda n„o eliminou 15 deles
+misionGranjero_solved;That makes 15 of those dead, here is your payment.;perfecto, esos son 15, mas tranquilidad para mi, este es tu pago;perfeito, j· foram os 15, fico mais tranquilo. aqui est· seu pagamento
+misionGranjero_end;That's enough for now;eso fue sufuciente por ahora;isso foi suficiente por agora
+tut1;Hello, you must be very confused.;Hola, debes estar muy confundido.;Ol·, vocÍ deve estar muito confuso.
+tut2;In fact, all of us who have arrived here are still confused.;De hecho, todos los que hemos llegado aqui aun estamos confundidos.;Na verdade, todos nÛs que chegamos aqui ainda estamos confusos.
+tut3;Come on;Vamos;Vamos
+tut4;Look at this.;Mira esto.;Olhe isto.
+tut5;This is a slime. They are aggressive, but I have this one under control.;Esto es un slime. Son agresivos, pero tengo a este controlado.;Isso È um Slime. Eles s„o agressivos, mas este aqui est· sob controle.
+tut6;Creatures like this infest this entire place. ;Criaturas como esta infestan todo este lugar. ;Criaturas como esta infestam todo este lugar.
+tut7;People like you and me from all eras who have appeared here have studied this place and these creatures.;Personas como tu y yo de todas las epocas que hemos aparecido aqui hemos estudiado a este lugar y a estas criaturas.;Pessoas como vocÍ e eu de todos os tempos que apareceram aqui estudaram este lugar e essas criaturas.
+tut8;They are dangerous. You must learn to defend yourself from them.;Son peligrosas. Debes aprender a defenderte de ellas.;Eles s„o perigosos. VocÍ deve aprender a se defender deles.
+tut9;Try this.;Prueba con esto.;Tente com isso.
+tut10;Perfect. Now, try with a bow.;Perfecto. Ahora prueba con un arco.;Perfeito. Agora experimente um arco.
+tut11;To use it, you need arrows. Here are some. You can check them in the inventory.;Para usarlo necesitas flechas. Aqui hay algunas. Puedes revisarlas en el inventario.;Para us·-lo vocÍ precisa de flechas. Aqui est„o algumas. VocÍ pode verificar isso no invent·rio.
+tut12;Phew, you know this. You can choose to use the bow or a melee weapon.;Uff, le sabes a esto. Puedes elegir usar el arco o un arma cuerpo a cuerpo.;Uau, vocÍ È bom nisso. VocÍ pode optar por usar o arco ou uma arma corpo a corpo.
+tut13;Take a look at the settings to find controls that feel more comfortable to you.;Echale un vistazo a los ajustes para encontrar los controles que te parezcan mas comodos.;DÍ uma olhada nas configuraÁıes para encontrar os controles mais confort·veis ??para vocÍ.
+tut14;If you get hurt, you can heal yourself with health potions. ;Si te lastiman, puedes curarte con pociones de vida. ;Se vocÍ se machucar, poder· se curar com poÁıes de sa˙de.
+tut15;You can also glance at the map of the island to orient yourself better.;Tambien puedes ojear el mapa de la isla para orientarte mejor.;VocÍ tambÈm pode consultar o mapa da ilha para se orientar melhor.
+tut16;Come.;Ven.;Venha.
+tut17;If you find a port, you can travel to other islands. You'll encounter different kinds of creatures, some particularly dangerous. You'll also find allies with whom you can buy or sell things.;Si encuentras un puerto, puedes viajar a otras islas. Encontraras diferentes clases de criaturas, algunas especialmente peligrosas. Tambien encontraras aliados a los que les puedes comprar o vender cosas.;Se encontrar um porto, poder· viajar para outras ilhas. VocÍ encontrar· diferentes tipos de criaturas, algumas especialmente perigosas. VocÍ tambÈm encontrar· aliados de quem poder· comprar ou vender coisas.
+tut18;Remember, we're all in this together. We want to return to our homes. There's no need for senseless violence.;Recuerda que todos estamos en esto. Queremos volver a nuestros hogares. No tenemos por que ser violentos sin sentido.;Lembre-se de que estamos todos juntos nisso. Queremos voltar para nossas casas. N„o precisamos ser insensivelmente violentos.
+tut19;I hope I've helped you. Maybe we'll see each other later. Goodbye.;Espero haberte ayudado. Tal vez nos veamos despues. Hasta luego.;Espero ter ajudado. Talvez nos vejamos mais tarde. AtÈ logo.
+explorador;Explorer;explorador;Explorador
+pastor;Shepherd;pastor;Pastor
+arqueologo;Archaeologist;arqueologo;ArqueÛlogo
+misionExplorador;Hello, I'm an explorer. The city across the bridge is completely infested with very powerful monsters. I advise you to proceed with caution. Also, I don't know if you've heard of a special slime, if not, it's a much larger slime than the common ones and is very dangerous. But whoever defeats it will have a good reward from me. If you go west, you'll find a port that can take you to its island.;hola, soy un explorador, la ciudad curzando el puente esta completamente infestada por monstruos muy poderosos, te aconsejo que vayas con prudencia. Ademas, no se si ya hayas oido hablar de un slime especial, si no es asi, es un slime mucho mas grande que que el comun y es muy peligroso, pero aquel que lo venza tendra una buena recompenza de parte mia, si vas al oeste encontraras un puerto con el cual podras viajar a su isla.;Ol·, sou um explorador, a cidade do outro lado da ponte est· completamente infestada de monstros muito poderosos, aconselho que v· com cautela. AlÈm disso, n„o sei se vocÍ j· ouviu falar de um slime especial, se n„o, È um slime muito maior que o comum e È muito perigoso, mas darei uma boa recompensa para quem o derrotar, se vocÍ for pro oeste encontrar· um porto com o qual poder· viajar para a ilha deles.
+misionExplorador_active;Be careful with that slime, it's very dangerous.;ten cuidado con ese slime, es muy peligroso.;Cuidado com esse slime, È muito perigoso.
+misionExplorador_solved;Phew, you could defeat it. This is the reward I told you about. ;uff, pudiste vencerlo, esta es la recompensa de la que te habia hablado.;uff, pudiste vencerlo, toma la recompensa de la que te habia hablado.
+misionExplorador_end;I have nothing more to say except to take care when passing through the city.;no me queda mas qe decirte que te cuides cuando pases por la ciudad.;SÛ me resta dizer para vocÍ se cuidar quando passar pela cidade.
+misionArq1;Hello, I'm an archaeologist. I've heard that there are ruins of an ancient civilization around here. I would like to examine any interesting objects still there. Explore them, and I'll pay you based on what you find.;hola, soy un arqueologo, he oido que por estos lados hay ruinas de una civilizacion antigua, quisiera examinar cualquier objeto interesante que aun se encuentre alli, exploralas y te pagare segun lo que encuentres.;Ol·, sou arqueÛlogo, ouvi dizer que existem ruÌnas de uma civilizaÁ„o antiga por aqui, gostaria de examinar quaisquer objetos interessantes que ainda estejam l·, explor·-los e pagarei de acordo com o que encontrar.
+misionArq1_active;You might come across something interesting.;puede que ecuentres algo interesante.;Talvez vocÍ encontre algo interessante.
+misionArq1_solved;Thanks, this is very interesting. You can talk to me later once I decipher this message.;gracias, esto esta muy interesante, puedes hablar conmigo mas tarde que decifre este mensaje.;Obrigado, isso È muito interessante, vocÍ pode falar comigo mais tarde depois que eu decifrar esta mensagem.
+misionArq2;After deciphering the message, I came to the conclusion that beneath a pyramid, there is a tomb protected by ancient creatures, guarding a very valuable treasure. If you recover it, you'll be rewarded.;despues de decifrar el mensaje llegue a la conclusion e que debajo una piramide hay una tumba, protegida por criaturas antiguas, la cual resguarda un tesoro muy valioso, si lo recuperas tendras una recompensa.;Depois de decifrar a mensagem cheguei ‡ conclus„o que embaixo de uma pir‚mide existe uma tumba, protegida por criaturas antigas, que guarda um tesouro muito valioso, se vocÍ recuper·-lo ter· uma recompensa.
+misionArq2_active;Be careful, it's well known that beneath the largest pyramid is the lair of a super-evolved cactus, which is very dangerous and aggressive. Don't get confused.;ten cuidado, es muy sabido que bajo la piramide mas grande esta la guarida de un cactus super evolucionado, el cual es muy peligroso y agresivo, no te vallas a confundir.;Cuidado, È sabido que embaixo da pir‚mide maior fica o covil de um cacto superevoluÌdo, que È muito perigoso e agressivo, n„o se confunda.
+misionArq2_solved;This object meets all the descriptions of the message, it's definitely very valuable and deserves the reward.;este objeto cumple todas las descripciones del mensaje, definitivamente es muy valioso y merece la recompensa.;Este item atende a todas as descriÁıes da mensagem, È definitivamente muito valioso e merece a recompensa.
+misionArq2_end;This object will help us better understand this site and its ancient inhabitants.;este objeto nos ayudara a entender mejor este sitio, y a sus habitantes mas antiguos.;Este objeto nos ajudar· a compreender melhor este local e seus habitantes mais antigos.
+misionVeneno;I'm working on a more effective way to defend ourselves. To finish, I need snake venom, you can find some in the big fossil around here. Bring me 30 bottles, and I'll share my work with you. Just be careful, bring effective ways to heal yourself, they are very poisonous.;estoy trabajando en una forma de defendernos mas efectiva, para terminar necesito veneno de serpiente, puedes encontrar algunas en el gran fosil que hay por estos lados, traeme 30 botellas y compartire contigo mi trabajo, eso si, ten cuidado, lleva maneras efectivas para curarte, son muy venenosas.;Estou trabalhando em uma forma mais eficaz de nos defendermos, para finalizar preciso de veneno de cobra, vocÍs podem encontrar algumas em um grande fÛssil por aqui, tragam-me 30 garrafas e compartilharei meu trabalho com vocÍs, mas tomem cuidado, e levem algo para se curar, elas s„o muito venenosas.
+misionVeneno_active;Akilah can teach you a skill that can help with healing, or you can buy health potions from Adila.;akilah puede ense~arte una habilidad que puede ayudar a curarte, o puedes comprarle pociones de salud a Adila.;Akilah pode lhe ensinar uma habilidade que pode ajudar a cur·-lo, ou vocÍ pode comprar poÁıes de sa˙de de Adila.
+misionVeneno_solved;This is enough, this is what I was working on. You can throw these darts at three dangerous creatures, and they'll be poisoned.;esto es suficiente, esto es en lo que estaba trabajando, puedes lanzar estos dardos a 3 criaturas peligrosas y quedaran envenenadas.;Isso È o suficiente, È nisso que eu estava trabalhando, vocÍ pode lanÁar esses dardos em 3 criaturas perigosas e elas ser„o envenenadas.
+misionVeneno_end;You can also use snake venom for other things.;tambien puedes usar el veneno de serpiente para otras cosas.;VocÍ tambÈm pode usar veneno de cobra para outras coisas.
+misionTela;I am the one who makes clothes in this town. In the desert, it's very hot, so we need fabric that protects us from the sun but isn't too hot. I heard that spider silk can be used to make such fabric. If you get me 50 spider silks, I'll pay you.;soy el que confecciona la ropa en este pueblo, en el desierto hace mucho calor, asi que necesitamos una tela que nos proteja del sol pero que no sea tan calurosa, escuche que con la tela de ara~a se puede hacer una tela asi, si me consigues 50 telas de ara~a te pagare.;Sou eu que faÁo as roupas nesta cidade, no deserto faz muito calor, ent„o precisamos de um tecido que nos proteja do sol mas que n„o seja t„o quente, ouvi dizer que com teia de aranha vocÍ pode fazer um tecido assim, se vocÍ me der 50 teias de aranha eu te pagarei.
+misionTela_active;Phew, is it just me, or is it getting hot?;uff, es mi impresion o esta haciendo calor.;Nossa, È impress„o minha ou est· esquentando.
+misionTela_solved;These are the fibers I needed. Thanks for doing me this favor.;estas son las fibras que necesitaba, gracias por hacerme este favor.;Essas s„o as fibras que eu precisava, obrigado por me fazer esse favor.
+misionTela_end;Making clothes takes time, don't rush me.;la confeccion de ropa lleva tiempo, no me apures.;Fazer roupas leva tempo, n„o me apresse.
+elegir_servidor;Choose a server;elige un servidor;Escolha um servidor

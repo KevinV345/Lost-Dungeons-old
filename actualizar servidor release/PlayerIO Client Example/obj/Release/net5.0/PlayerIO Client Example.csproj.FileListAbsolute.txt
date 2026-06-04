@@ -1,0 +1,22 @@
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIO Client Example.exe
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIO Client Example.deps.json
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIO Client Example.runtimeconfig.json
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIO Client Example.runtimeconfig.dev.json
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIO Client Example.dll
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIO Client Example.pdb
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\Renci.SshNet.dll
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\SshNet.Security.Cryptography.dll
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIOClient.dll
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\bin\Release\net5.0\PlayerIOClient.xml
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.csproj.AssemblyReference.cache
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.AssemblyInfoInputs.cache
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.AssemblyInfo.cs
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.csproj.CoreCompileInputs.cache
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.csproj.CopyComplete
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.dll
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\refint\PlayerIO Client Example.dll
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.pdb
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\PlayerIO Client Example.genruntimeconfig.cache
+C:\Users\varga\OneDrive\Escritorio\sube mapa\PlayerIO Client Example\obj\Release\net5.0\ref\PlayerIO Client Example.dll

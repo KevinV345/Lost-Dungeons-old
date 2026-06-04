@@ -1,0 +1,461 @@
+# depslib dependency file v1.0
+1725908885 source:c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\native-lib.cpp
+	<utility>
+	"includes.h"
+	"items.h"
+	"misc_data.h"
+	"entity.h"
+	"adornos.h"
+	"punto_de_tp.h"
+	"npc.h"
+	"img_piso.h"
+	"mapa.h"
+	"letra_flotante.h"
+	"puntos_minimapa.h"
+	"particula.h"
+	"flecha.h"
+	"efectos.h"
+	"habilidades.h"
+	"player.h"
+	"raycast.h"
+	"notificacion.h"
+	"carga_imagenes.h"
+	"tutorial.h"
+
+1711062702 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\includes.h
+	<string>
+	"base.h"
+	"gamepad.h"
+	"interface_android.h"
+	<bitset>
+	<iomanip>
+	"color.h"
+	"item_names.h"
+
+1725909344 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\base.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_ttf.h"
+	"allegro5/allegro_image.h"
+	"allegro5/allegro_primitives.h"
+	"allegro5/allegro_audio.h"
+	"allegro5/allegro_acodec.h"
+	"allegro5/allegro_android.hpp"
+	"allegro5/allegro_color.h"
+	<jni.h>
+	<android/native_activity.h>
+	<android/input.h>
+	<android/keycodes.h>
+	<sys/stat.h>
+	<android/log.h>
+	<sys/socket.h>
+	<netinet/in.h>
+	<arpa/inet.h>
+	<netdb.h>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<allegro5/allegro_audio.h>
+	<allegro5/allegro_acodec.h>
+	<allegro5/allegro_native_dialog.h>
+	<allegro5/allegro_windows.h>
+	<allegro5/allegro_color.h>
+	<allegro5/allegro_opengl.h>
+	<allegro5/allegro_direct3d.h>
+	<sstream>
+	<functional>
+	<fstream>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<string>
+	<vector>
+	<cmath>
+	<dirent.h>
+	<map>
+	<clocale>
+	<algorithm>
+	"random.h"
+	<queue>
+	"pio.h"
+	"colision.h"
+	"pathFind2.hpp"
+	"defines.h"
+	"minimp3.h"
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro.h
+	"allegro5/base.h"
+	"allegro5/altime.h"
+	"allegro5/bitmap.h"
+	"allegro5/bitmap_draw.h"
+	"allegro5/bitmap_io.h"
+	"allegro5/bitmap_lock.h"
+	"allegro5/blender.h"
+	"allegro5/clipboard.h"
+	"allegro5/color.h"
+	"allegro5/config.h"
+	"allegro5/cpu.h"
+	"allegro5/debug.h"
+	"allegro5/display.h"
+	"allegro5/drawing.h"
+	"allegro5/error.h"
+	"allegro5/events.h"
+	"allegro5/file.h"
+	"allegro5/fixed.h"
+	"allegro5/fmaths.h"
+	"allegro5/fshook.h"
+	"allegro5/fullscreen_mode.h"
+	"allegro5/haptic.h"
+	"allegro5/joystick.h"
+	"allegro5/keyboard.h"
+	"allegro5/memory.h"
+	"allegro5/monitor.h"
+	"allegro5/mouse.h"
+	"allegro5/mouse_cursor.h"
+	"allegro5/path.h"
+	"allegro5/render_state.h"
+	"allegro5/shader.h"
+	"allegro5/system.h"
+	"allegro5/threads.h"
+	"allegro5/timer.h"
+	"allegro5/tls.h"
+	"allegro5/touch_input.h"
+	"allegro5/transformations.h"
+	"allegro5/utf8.h"
+	"allegro5/alcompat.h"
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_font.h
+	"allegro5/allegro.h"
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_ttf.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_image.h
+	"allegro5/base.h"
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_primitives.h
+	<allegro5/allegro.h>
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_audio.h
+	"allegro5/allegro.h"
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_acodec.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_audio.h"
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_android.hpp
+	<jni.h>
+
+1697918064 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_color.h
+	"allegro5/allegro.h"
+
+1697918066 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\random.h
+	<stdio.h>
+	<iostream>
+
+1725908999 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\pio.h
+	<fstream>
+	<string>
+	<cstdlib>
+	<cstdio>
+
+1697918065 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\colision.h
+	<cmath>
+
+1697918066 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\pathfind2.hpp
+
+1725418304 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\defines.h
+
+1712708557 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\minimp3.h
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<intrin.h>
+	<immintrin.h>
+	<arm_neon.h>
+
+1697918065 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\gamepad.h
+
+1710984264 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\interface_android.h
+
+1697918065 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\color.h
+	<iostream>
+	<windows.h>
+
+1708822369 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\item_names.h
+
+1697918065 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\items.h
+
+1703288984 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\misc_data.h
+
+1710963034 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\entity.h
+
+1703188984 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\adornos.h
+
+1703091145 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\punto_de_tp.h
+
+1710878789 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\npc.h
+
+1697918065 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\img_piso.h
+
+1710899073 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\mapa.h
+
+1710877953 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\letra_flotante.h
+
+1701104518 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\puntos_minimapa.h
+
+1710878018 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\particula.h
+
+1710877882 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\flecha.h
+
+1697918065 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\efectos.h
+
+1697918065 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\habilidades.h
+
+1710966430 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\player.h
+
+1698462040 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\raycast.h
+
+1710878291 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\notificacion.h
+
+1708626034 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\carga_imagenes.h
+
+1702922200 c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\tutorial.h
+
+1697918066 source:c:\kevin\mmo\mmo client cross_platform\app\src\main\cpp\recurso importante.rc
+
+1725908885 source:c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\native-lib.cpp
+	<utility>
+	"includes.h"
+	"items.h"
+	"misc_data.h"
+	"entity.h"
+	"adornos.h"
+	"punto_de_tp.h"
+	"npc.h"
+	"img_piso.h"
+	"mapa.h"
+	"letra_flotante.h"
+	"puntos_minimapa.h"
+	"particula.h"
+	"flecha.h"
+	"efectos.h"
+	"habilidades.h"
+	"player.h"
+	"raycast.h"
+	"notificacion.h"
+	"carga_imagenes.h"
+	"tutorial.h"
+
+1725931173 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\includes.h
+	<string>
+	"base.h"
+	"gamepad.h"
+	"interface_android.h"
+	<bitset>
+	<iomanip>
+	"color.h"
+	"item_names.h"
+
+1725909344 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\base.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_ttf.h"
+	"allegro5/allegro_image.h"
+	"allegro5/allegro_primitives.h"
+	"allegro5/allegro_audio.h"
+	"allegro5/allegro_acodec.h"
+	"allegro5/allegro_android.hpp"
+	"allegro5/allegro_color.h"
+	<jni.h>
+	<android/native_activity.h>
+	<android/input.h>
+	<android/keycodes.h>
+	<sys/stat.h>
+	<android/log.h>
+	<sys/socket.h>
+	<netinet/in.h>
+	<arpa/inet.h>
+	<netdb.h>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<allegro5/allegro_audio.h>
+	<allegro5/allegro_acodec.h>
+	<allegro5/allegro_native_dialog.h>
+	<allegro5/allegro_windows.h>
+	<allegro5/allegro_color.h>
+	<allegro5/allegro_opengl.h>
+	<allegro5/allegro_direct3d.h>
+	<sstream>
+	<functional>
+	<fstream>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<string>
+	<vector>
+	<cmath>
+	<dirent.h>
+	<map>
+	<clocale>
+	<algorithm>
+	"random.h"
+	<queue>
+	"pio.h"
+	"colision.h"
+	"pathFind2.hpp"
+	"defines.h"
+	"minimp3.h"
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro.h
+	"allegro5/base.h"
+	"allegro5/altime.h"
+	"allegro5/bitmap.h"
+	"allegro5/bitmap_draw.h"
+	"allegro5/bitmap_io.h"
+	"allegro5/bitmap_lock.h"
+	"allegro5/blender.h"
+	"allegro5/clipboard.h"
+	"allegro5/color.h"
+	"allegro5/config.h"
+	"allegro5/cpu.h"
+	"allegro5/debug.h"
+	"allegro5/display.h"
+	"allegro5/drawing.h"
+	"allegro5/error.h"
+	"allegro5/events.h"
+	"allegro5/file.h"
+	"allegro5/fixed.h"
+	"allegro5/fmaths.h"
+	"allegro5/fshook.h"
+	"allegro5/fullscreen_mode.h"
+	"allegro5/haptic.h"
+	"allegro5/joystick.h"
+	"allegro5/keyboard.h"
+	"allegro5/memory.h"
+	"allegro5/monitor.h"
+	"allegro5/mouse.h"
+	"allegro5/mouse_cursor.h"
+	"allegro5/path.h"
+	"allegro5/render_state.h"
+	"allegro5/shader.h"
+	"allegro5/system.h"
+	"allegro5/threads.h"
+	"allegro5/timer.h"
+	"allegro5/tls.h"
+	"allegro5/touch_input.h"
+	"allegro5/transformations.h"
+	"allegro5/utf8.h"
+	"allegro5/alcompat.h"
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_font.h
+	"allegro5/allegro.h"
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_ttf.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_image.h
+	"allegro5/base.h"
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_primitives.h
+	<allegro5/allegro.h>
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_audio.h
+	"allegro5/allegro.h"
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_acodec.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_audio.h"
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_android.hpp
+	<jni.h>
+
+1697918064 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\allegro5\allegro_color.h
+	"allegro5/allegro.h"
+
+1697918066 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\random.h
+	<stdio.h>
+	<iostream>
+
+1725908999 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\pio.h
+	<fstream>
+	<string>
+	<cstdlib>
+	<cstdio>
+
+1697918065 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\colision.h
+	<cmath>
+
+1697918066 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\pathfind2.hpp
+
+1725931564 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\defines.h
+
+1712708557 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\minimp3.h
+	<stdint.h>
+	<stdlib.h>
+	<string.h>
+	<intrin.h>
+	<immintrin.h>
+	<arm_neon.h>
+
+1697918065 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\gamepad.h
+
+1710984264 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\interface_android.h
+
+1697918065 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\color.h
+	<iostream>
+	<windows.h>
+
+1708822369 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\item_names.h
+
+1697918065 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\items.h
+
+1703288984 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\misc_data.h
+
+1710963034 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\entity.h
+
+1703188984 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\adornos.h
+
+1703091145 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\punto_de_tp.h
+
+1710878789 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\npc.h
+
+1697918065 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\img_piso.h
+
+1710899073 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\mapa.h
+
+1710877953 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\letra_flotante.h
+
+1701104518 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\puntos_minimapa.h
+
+1710878018 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\particula.h
+
+1710877882 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\flecha.h
+
+1697918065 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\efectos.h
+
+1697918065 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\habilidades.h
+
+1710966430 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\player.h
+
+1698462040 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\raycast.h
+
+1710878291 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\notificacion.h
+
+1708626034 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\carga_imagenes.h
+
+1702922200 c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\tutorial.h
+
+1697918066 source:c:\users\vargas\desktop\mmo\mmo client cross_platform\app\src\main\cpp\recurso importante.rc
+

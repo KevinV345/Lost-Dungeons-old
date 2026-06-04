@@ -1,0 +1,2 @@
+CALL gradlew installDebug
+pause

@@ -1,0 +1,9 @@
+# ninja log v5
+1	49702	7476316041008557	CMakeFiles/native-lib.dir/native-lib.cpp.o	a2e9070aab67ecd9
+49720	50169	7476316045852325	C:/Users/vargas/Desktop/mmo/mmo client cross_platform/app/build/intermediates/cxx/RelWithDebInfo/1g5d115f/obj/x86/libnative-lib.so	e1b0e112aba73426
+8	49163	7476326763295152	CMakeFiles/native-lib.dir/native-lib.cpp.o	a2e9070aab67ecd9
+49165	49430	7476326766576444	C:/Users/vargas/Desktop/mmo/mmo client cross_platform/app/build/intermediates/cxx/RelWithDebInfo/1g5d115f/obj/x86/libnative-lib.so	e1b0e112aba73426
+6	47849	7476331838738533	CMakeFiles/native-lib.dir/native-lib.cpp.o	a2e9070aab67ecd9
+47850	48108	7476331841863522	C:/Users/vargas/Desktop/mmo/mmo client cross_platform/app/build/intermediates/cxx/RelWithDebInfo/1g5d115f/obj/x86/libnative-lib.so	e1b0e112aba73426
+16	49540	7476350068719263	CMakeFiles/native-lib.dir/native-lib.cpp.o	a2e9070aab67ecd9
+49541	50089	7476350074501146	C:/Users/vargas/Desktop/mmo/mmo client cross_platform/app/build/intermediates/cxx/RelWithDebInfo/1g5d115f/obj/x86/libnative-lib.so	e1b0e112aba73426

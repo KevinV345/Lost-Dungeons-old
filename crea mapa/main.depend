@@ -1,0 +1,332 @@
+# depslib dependency file v1.0
+1663036600 source:c:\users\dell\desktop\main\main.cpp
+	"base.h"
+	<bitset>
+	<iomanip>
+
+1663033086 c:\users\dell\desktop\main\base.h
+	<functional>
+	<fstream>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<allegro5/allegro_native_dialog.h>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<iostream>
+	<string>
+	<vector>
+	<math.h>
+	<dirent.h>
+	<map>
+	"random.h"
+	"pio.h"
+
+1662677680 c:\users\dell\desktop\main\random.h
+	<stdio.h>
+	<iostream>
+
+1659653798 c:\users\dell\desktop\main\mapa.h
+	"base.h"
+	<map>
+	"animador.h"
+	"item.h"
+
+1658527069 c:\users\dell\desktop\main\animacion.h
+
+1659631006 c:\users\dell\desktop\main\entidad.h
+	<functional>
+	"base.h"
+	"mapa.h"
+	"random.h"
+	"animador.h"
+	"inventario.h"
+
+1659106266 c:\users\dell\desktop\main\animador.h
+
+1659630118 c:\users\dell\desktop\main\ia.h
+	"base.h"
+	"inventario.h"
+
+1659629152 c:\users\dell\desktop\main\inventario.h
+	"base.h"
+	"item.h"
+
+1659629122 c:\users\dell\desktop\main\item.h
+	"base.h"
+
+1661441743 c:\users\dell\desktop\main\entity.h
+	<map>
+
+1661359302 c:\users\dell\desktop\main\file.h
+	"base.h"
+	"entity.h"
+
+1644368950 source:c:\users\dell\desktop\main\pugixml.cpp
+	"pugixml.hpp"
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<assert.h>
+	<limits.h>
+	<wchar.h>
+	<math.h>
+	<float.h>
+	<istream>
+	<ostream>
+	<string>
+	<new>
+	<stdint.h>
+
+1644368950 c:\users\dell\desktop\main\pugixml.hpp
+	"pugiconfig.hpp"
+	<stddef.h>
+	<exception>
+	<iterator>
+	<iosfwd>
+	<string>
+
+1644368950 c:\users\dell\desktop\main\pugiconfig.hpp
+
+1662827987 c:\users\dell\desktop\main\pio.h
+	<iostream>
+	<fstream>
+	<string>
+	<cstdlib>
+	<cstdio>
+	<WinSock2.h>
+
+1663093657 source:c:\users\dell\desktop\mmo client\main.cpp
+	"base.h"
+	<bitset>
+	<iomanip>
+
+1663033086 c:\users\dell\desktop\mmo client\base.h
+	<functional>
+	<fstream>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<allegro5/allegro_native_dialog.h>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<iostream>
+	<string>
+	<vector>
+	<math.h>
+	<dirent.h>
+	<map>
+	"random.h"
+	"pio.h"
+
+1662677680 c:\users\dell\desktop\mmo client\random.h
+	<stdio.h>
+	<iostream>
+
+1662827987 c:\users\dell\desktop\mmo client\pio.h
+	<iostream>
+	<fstream>
+	<string>
+	<cstdlib>
+	<cstdio>
+	<WinSock2.h>
+
+1663095463 source:c:\users\dell\desktop\mapa\main.cpp
+	"base.h"
+	<bitset>
+	<iomanip>
+
+1663094947 c:\users\dell\desktop\mapa\base.h
+	<functional>
+	<fstream>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<allegro5/allegro_native_dialog.h>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<iostream>
+	<string>
+	<vector>
+	<math.h>
+	<dirent.h>
+	<map>
+	<string>
+
+1664913830 source:c:\users\dell\desktop\crea mapa\main.cpp
+	<string>
+	"base.h"
+	<bitset>
+	<iomanip>
+	"interface_android.h"
+	<iostream>
+
+1664913492 c:\users\dell\desktop\crea mapa\base.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_ttf.h"
+	"allegro5/allegro_image.h"
+	"allegro5/allegro_primitives.h"
+	"allegro5/allegro_android.hpp"
+	<jni.h>
+	<android/native_activity.h>
+	<android/input.h>
+	<android/keycodes.h>
+	<sys/stat.h>
+	<android/log.h>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<functional>
+	<fstream>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<string>
+	<vector>
+	<math.h>
+	<dirent.h>
+	<map>
+
+1663880787 c:\users\dell\desktop\crea mapa\interface_android.h
+
+1664913830 source:c:\users\dell\desktop\mmo\crea mapa\main.cpp
+	<string>
+	"base.h"
+	<bitset>
+	<iomanip>
+	"interface_android.h"
+	<iostream>
+
+1664913492 c:\users\dell\desktop\mmo\crea mapa\base.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_ttf.h"
+	"allegro5/allegro_image.h"
+	"allegro5/allegro_primitives.h"
+	"allegro5/allegro_android.hpp"
+	<jni.h>
+	<android/native_activity.h>
+	<android/input.h>
+	<android/keycodes.h>
+	<sys/stat.h>
+	<android/log.h>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<functional>
+	<fstream>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<string>
+	<vector>
+	<math.h>
+	<dirent.h>
+	<map>
+
+1663880787 c:\users\dell\desktop\mmo\crea mapa\interface_android.h
+
+1697309881 source:c:\users\varga\escritorio\mmo\crea mapa\main.cpp
+	<string>
+	"base.h"
+	<bitset>
+	<iomanip>
+	"interface_android.h"
+	<iostream>
+
+1697311713 c:\users\varga\escritorio\mmo\crea mapa\base.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_ttf.h"
+	"allegro5/allegro_image.h"
+	"allegro5/allegro_primitives.h"
+	"allegro5/allegro_android.hpp"
+	<jni.h>
+	<android/native_activity.h>
+	<android/input.h>
+	<android/keycodes.h>
+	<sys/stat.h>
+	<android/log.h>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<functional>
+	<fstream>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<string>
+	<vector>
+	<math.h>
+	<dirent.h>
+	<map>
+
+1696363783 c:\users\varga\escritorio\mmo\crea mapa\interface_android.h
+
+1703253175 source:c:\users\varga\onedrive\escritorio\mmo\crea mapa\main.cpp
+	<string>
+	"base.h"
+	<bitset>
+	<iomanip>
+	"interface_android.h"
+	<iostream>
+
+1699630415 c:\users\varga\onedrive\escritorio\mmo\crea mapa\base.h
+	"allegro5/allegro.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_font.h"
+	"allegro5/allegro_ttf.h"
+	"allegro5/allegro_image.h"
+	"allegro5/allegro_primitives.h"
+	"allegro5/allegro_android.hpp"
+	<jni.h>
+	<android/native_activity.h>
+	<android/input.h>
+	<android/keycodes.h>
+	<sys/stat.h>
+	<android/log.h>
+	<allegro5/allegro.h>
+	<allegro5/allegro_font.h>
+	<allegro5/allegro_ttf.h>
+	<allegro5/allegro_image.h>
+	<allegro5/allegro_primitives.h>
+	<functional>
+	<fstream>
+	<stdio.h>
+	<thread>
+	<mutex>
+	<fstream>
+	<string>
+	<vector>
+	<math.h>
+	<dirent.h>
+	<map>
+	<iostream>
+
+1697918043 c:\users\varga\onedrive\escritorio\mmo\crea mapa\interface_android.h
+

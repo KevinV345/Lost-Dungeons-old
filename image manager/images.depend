@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1686945273 source:c:\users\varga\escritorio\images\main.cpp
+	<iostream>
+	<cstdlib>
+	<string>
+	<allegro5/allegro.h>
+	<allegro5/allegro_image.h>
+

@@ -1,0 +1,83 @@
+# depslib dependency file v1.0
+1676853068 source:c:\users\varga\escritorio\native_lib\main.cpp
+	"arkae/arkae.h"
+	"main.h"
+
+1676852771 c:\users\varga\escritorio\native_lib\arkae\arkae.h
+	<iostream>
+	<sstream>
+	<vector>
+	<string>
+	<string.h>
+	<bitset>
+	<fstream>
+	<map>
+	<algorithm>
+	<memory>
+	<thread>
+	<mutex>
+	<allegro5/allegro5.h>
+	<locale.h>
+	"color.h"
+	"string_functions.h"
+	"var.h"
+	"funciones.h"
+	"c_fun.h"
+
+1660664063 c:\users\varga\escritorio\native_lib\arkae\color.h
+	<iostream>
+	<windows.h>
+
+1676763348 c:\users\varga\escritorio\native_lib\arkae\string_functions.h
+
+1676760253 c:\users\varga\escritorio\native_lib\arkae\var.h
+
+1676758842 c:\users\varga\escritorio\native_lib\arkae\funciones.h
+
+1676763160 c:\users\varga\escritorio\native_lib\arkae\c_fun.h
+
+1676854033 c:\users\varga\escritorio\native_lib\main.h
+	<windows.h>
+
+1678461912 source:c:\users\varga\escritorio\interprete\native_lib\main.cpp
+	"../arkae/arkae.h"
+	"main.h"
+	<allegro5/allegro.h>
+	<allegro5/allegro_image.h>
+
+1676852771 c:\users\varga\escritorio\interprete\arkae\arkae.h
+	<iostream>
+	<sstream>
+	<vector>
+	<string>
+	<string.h>
+	<bitset>
+	<fstream>
+	<map>
+	<algorithm>
+	<memory>
+	<thread>
+	<mutex>
+	<allegro5/allegro5.h>
+	<locale.h>
+	"color.h"
+	"string_functions.h"
+	"var.h"
+	"funciones.h"
+	"c_fun.h"
+
+1660664063 c:\users\varga\escritorio\interprete\arkae\color.h
+	<iostream>
+	<windows.h>
+
+1678460510 c:\users\varga\escritorio\interprete\arkae\string_functions.h
+
+1678467359 c:\users\varga\escritorio\interprete\arkae\var.h
+
+1678468232 c:\users\varga\escritorio\interprete\arkae\funciones.h
+
+1678462613 c:\users\varga\escritorio\interprete\arkae\c_fun.h
+
+1676854033 c:\users\varga\escritorio\interprete\native_lib\main.h
+	<windows.h>
+

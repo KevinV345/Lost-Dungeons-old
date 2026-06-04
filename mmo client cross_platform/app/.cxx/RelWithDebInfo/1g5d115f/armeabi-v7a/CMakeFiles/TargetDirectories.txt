@@ -1,0 +1,3 @@
+C:/Users/vargas/Desktop/mmo/mmo client cross_platform/app/.cxx/RelWithDebInfo/1g5d115f/armeabi-v7a/CMakeFiles/native-lib.dir
+C:/Users/vargas/Desktop/mmo/mmo client cross_platform/app/.cxx/RelWithDebInfo/1g5d115f/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/vargas/Desktop/mmo/mmo client cross_platform/app/.cxx/RelWithDebInfo/1g5d115f/armeabi-v7a/CMakeFiles/rebuild_cache.dir

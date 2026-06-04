@@ -1,0 +1,992 @@
+espa~ol,english,portugu\2s
+
+item_0
+arco
+bow
+arco
+
+item_1
+arco de hierro
+iron bow
+arco de ferro
+
+item_2
+arco de minotauro
+minotaur bow
+arco de minotauro
+
+item_3
+arco de cobre
+copper bow
+arco de cobre
+
+item_4
+arco de oro
+golden bow
+arco de ouro
+
+item_5
+arco de cactus
+cactus bow
+arco de cacto
+
+item_6
+arco de fuego
+fire bow
+arco de fogo
+
+item_7
+arco de hielo
+ice bow
+arco de gelo
+
+item_8
+arco de acido
+acid bow
+arco de acido
+
+item_9
+arco electrico
+electric bow
+arco eletrico
+
+item_10
+palo
+wooden stick
+graveto
+
+item_11
+espada de hierro
+iron sword
+espada de ferro
+
+item_12
+hacha
+axe
+machado
+
+item_13
+espada de cobre
+copper sword
+espada de cobre
+
+item_14
+espada de oro
+golden sword
+espada de ouro
+
+item_15
+espada de cactus
+cactus sword
+espada de cacto
+
+item_16
+espada de fuego
+fire sword
+espada de fogo
+
+item_17
+espada de hielo
+ice sword
+espada de gelo
+
+item_18
+espada de acido
+acid sword
+espada de acido
+
+item_19
+espada electrica
+electric sword
+espada eletrica
+
+item_20
+escudo de madera
+wooden shield
+escudo de madeira
+
+item_21
+escudo de hierro
+iron shield
+escudo de ferro
+
+item_22
+escudo minotauro
+minotaur shield
+escudo minotauro
+
+item_23
+escudo de cobre
+copper shield
+escudo de cobre
+
+item_24
+escudo de oro
+golden shield
+escudo de ouro
+
+item_25
+escudo de cactus
+cactus shield
+escudo de cacto
+
+item_26
+escudo de fuego
+fire shield
+escudo de fogo
+
+item_27
+escudo de hielo
+ice shield
+escudo de gelo
+
+item_28
+escudo de acido
+acid shield
+escudo de acido
+
+item_29
+escudo electrico
+electric shield
+escudo eletrico
+
+item_30
+casco de cuero
+leather helmet
+capacete de couro
+
+item_31
+casco de hierro
+iron helmet
+capacete de ferro
+
+item_32
+casco minotauro
+minotaur helmet
+capacete minotauro
+
+item_33
+casco de cobre
+copper helmet
+capacete de cobre
+
+item_34
+casco de oro
+golden helmet
+capacete de ouro
+
+item_35
+casco de cactus
+cactus helmet
+capacete de cacto
+
+item_36
+casco de fuego
+fire helmet
+capacete de fogo
+
+item_37
+casco de hielo
+ice helmet
+capacete de gelo
+
+item_38
+casco de acido
+acid helmet
+capacete de acido
+
+item_39
+casco electrico
+electric helmet
+capacete eletrico
+
+item_40
+armadura de cuero
+leather armor
+armadura de couro
+
+item_41
+armadura de hierro
+iron armor
+armadura de ferro
+
+item_42
+armadura minotauro
+minotaur armor
+armadura minotauro
+
+item_43
+armadura de cobre
+copper armor
+armadura de cobre
+
+item_44
+armadura de oro
+golden armor
+armadura de ouro
+
+item_45
+armadura de cactus
+cactus armor
+armadura de cacto
+
+item_46
+armadura de fuego
+fire armor
+armadura de fogo
+
+item_47
+armadura de hielo
+ice armor
+armadura de gelo
+
+item_48
+armadura de acido
+acid armor
+armadura de acido
+
+item_49
+armadura electrica
+electric armor
+armadura eletrica
+
+item_50
+flecha
+arrow
+flecha
+
+item_51
+pocion de vida
+life potion
+elixir de vida
+
+item_52
+pocion de mana
+mana potion
+elixir de mana
+
+item_53
+llave1
+key1
+chave1
+
+item_54
+llave2
+key2
+chave2
+
+item_55
+llave3
+key3
+chave3
+
+item_56
+llave4
+key4
+chave4
+
+item_57
+llave5
+key5
+chave5
+
+item_58
+llave6
+key6
+chave6
+
+item_59
+llave7
+key7
+chave7
+
+item_60
+llave8
+key8
+chave8
+
+item_61
+llave9
+key9
+chave9
+
+item_62
+llave10
+key10
+chave10
+
+item_63
+espadas giratorias
+spinning swords
+espadas giratorias
+
+item_64
+bola de fuego
+fireball
+bola de fogo
+
+item_65
+torreta
+turret
+torre de artilharia
+
+item_66
+oro
+gold
+ouro
+
+item_67
+teletransportacion
+teleportation
+teleporte
+
+item_68
+mina
+mine
+mina
+
+item_69
+dardos venenosos
+poison darts
+dardos envenenados
+
+item_70
+campo de fuerza inversor
+inverting force field
+campo de força refletor
+
+item_71
+campo de fuerza
+force field
+campo de força
+
+item_72
+campo de fuerza curador
+healing force field
+campo de força de cura
+
+item_73
+flechas perseguidoras
+chasing arrows
+flechas perseguidoras
+
+item_74
+curacion
+cure
+cura
+
+item_75
+zona de fuego
+fire zone
+zona de fogo
+
+item_76
+huevo de dragon
+dragon egg
+ovo de dragão
+
+item_77
+transmisor intergalactico
+intergalactic transmitter
+transmissor intergalactico
+
+item_d_0
+arco nivel 1.
+level 1 bow.
+arco lvl 1.
+
+item_d_1
+arco nivel 2.
+level 2 bow.
+arco lvl 2.
+
+item_d_2
+arco nivel 3.
+level 3 bow.
+arco lvl 3.
+
+item_d_3
+arco nivel 4.
+level 4 bow.
+arco lvl 4.
+
+item_d_4
+arco nivel 5.
+level 5 bow.
+arco lvl 5.
+
+item_d_5
+arco nivel 6.\ngenera un 20% de espinas
+level 6 bow.\ngenerates 20% spikes
+arco lvl 6.\ngera um 20% de espinhos
+
+item_d_6
+arco nivel 7.\nincendia a los enemigos
+level 7 bow.\nsets enemies on fire
+arco lvl 7.\nincendeia os inimigos
+
+item_d_7
+arco nivel 8.\ncongela a los enemigos
+level 8 bow.\nfreezes enemies
+arco lvl 8.\ncongela os inimigos
+
+item_d_8
+arco nivel 9.\ncausa acido
+level 9 arc.\ncauses acid
+arco lvl 9.\ncausa acido
+
+item_d_9
+arco nivel 10.\n33% de probabilidad de causar electricidad
+level 10 bow.\n33% chance to cause electricity
+arco lvl 10.\n33% de chance de eletrocutar
+
+item_d_10
+palo nivel 1.
+level 1 sword.
+graveto lvl 1.
+
+item_d_11
+espada nivel 2.
+level 2 sword.
+espada lvl 2.
+
+item_d_12
+hacha nivel 3.
+level 3 axe.
+machado lvl 3.
+
+item_d_13
+espada nivel 4.
+level 4 sword.
+espada lvl 4.
+
+item_d_14
+espada nivel 5.
+level 5 sword.
+espada lvl 5.
+
+item_d_15
+espada nivel 6.\ngenera un 20% de espinas
+level 6 sword.\ngenerates 20% spikes
+espada lvl 6.\ngera um 20% de espinhos
+
+item_d_16
+espada nivel 7.\nincendia a los enemigos
+level 7 sword.\nsets enemies on fire
+espada lvl 6.\nincendeia os inimigos
+
+item_d_17
+espada nivel 8.\ncongela a los enemigos
+level 8 sword.\nfreezes enemies
+espada lvl 8.\ncongela os inimigos
+
+item_d_18
+espada nivel 9.\ncausa acido
+level 9 sword.\ncauses acid
+espada lvl 9.\ncausa acido
+
+item_d_19
+espada nivel 10.\n33% de probabilidad de causar electricidad
+level 10 sword.\n33% chance to cause electricity
+espada lvl 10.\n33% de chance de eletrocutar
+
+
+item_d_20
+escudo nivel 1.
+shield level 1.
+escudo lvl 1.
+
+item_d_21
+escudo nivel 2.
+shield level 2.
+escudo lvl 2.
+
+item_d_22
+escudo nivel 3.
+shield level 3.
+escudo lvl 3.
+
+item_d_23
+escudo nivel 4.
+shield level 4.
+escudo lvl 4.
+
+item_d_24
+escudo nivel 5.
+shield level 5.
+escudo lvl 5.
+
+item_d_25
+escudo nivel 6.\ngenera un 20% de espinas
+shield level 6.\ngenerates 20% spikes
+escudo lvl 6.\ngera um 20% de espinhos
+
+item_d_26
+escudo nivel 7.
+shield level 7.
+escudo lvl 7.
+
+item_d_27
+escudo nivel 8.
+shield level 8.
+escudo lvl 8.
+
+item_d_28
+escudo nivel 9.
+shield level 9.
+escudo lvl 9.
+
+item_d_29
+escudo nivel 10.
+shield level 10.
+escudo lvl 10.
+
+item_d_30
+casco nivel 1.
+helmet level 1.
+capacete lvl 1.
+
+item_d_31
+casco nivel 2.
+helmet level 2.
+capacete lvl 2.
+
+item_d_32
+casco nivel 3.
+helmet level 3.
+capacete lvl 3.
+
+item_d_33
+casco nivel 4.
+helmet level 4.
+capacete lvl 4.
+
+item_d_34
+casco nivel 5.
+helmet level 5.
+capacete lvl 5.
+
+item_d_35
+casco nivel 6.\ngenera un 20% de espinas
+helmet level 6.\ngenerates 20% spikes
+capacete lvl 6.\ngera um 20% de espinhos
+
+item_d_36
+casco nivel 7.
+helmet level 7.
+capacete lvl 7.
+
+item_d_37
+casco nivel 8.
+helmet level 8.
+capacete lvl 8.
+
+item_d_38
+casco nivel 9.
+helmet level 9.
+capacete lvl 9.
+
+item_d_39
+casco nivel 10.
+helmet level 10.
+capacete lvl 10.
+
+item_d_40
+armadura nivel 1
+armor level 1
+armadura lvl 1
+
+item_d_41
+armadura nivel 2
+armor level 2
+armadura lvl 2
+
+item_d_42
+armadura nivel 3
+armor level 3
+armadura lvl 3
+
+item_d_43
+armadura nivel 4
+armor level 4
+armadura lvl 4
+
+item_d_44
+armadura nivel 5
+armor level 5
+armadura lvl 5
+
+item_d_45
+armadura nivel 6.\ngenera un 20% de espinas
+armor level 6.\ngenerates 20% spikes
+armadura lvl 6.\ngera um 20% de espinhos
+
+item_d_46
+armadura nivel 7
+armor level 7
+armadura lvl 7
+
+item_d_47
+armadura nivel 8
+armor level 8
+armadura lvl 8
+
+item_d_48
+armadura nivel 9
+armor level 9
+armadura lvl 9
+
+item_d_49
+armadura nivel 10
+armor level 10
+armadura lvl 10
+
+item_d_50
+proyectiles usados por las armas a distancia
+projectiles used by ranged weapons
+proj\8teis usados ​​por armas de longo alcance
+
+item_d_51
+cura 10 ps
+heals 10 hp
+cura 1 ps
+
+item_d_52
+cura 10 mp
+heals 10 mp
+cura 10 mp
+
+item_d_53
+undefined
+undefined
+undefined
+
+item_d_54
+undefined
+undefined
+undefined
+
+item_d_55
+undefined
+undefined
+undefined
+
+item_d_56
+undefined
+undefined
+undefined
+
+item_d_57
+undefined
+undefined
+undefined
+
+item_d_58
+undefined
+undefined
+undefined
+
+item_d_59
+undefined
+undefined
+undefined
+
+item_d_60
+undefined
+undefined
+undefined
+
+item_d_61
+undefined
+undefined
+undefined
+
+item_d_62
+undefined
+undefined
+undefined
+
+item_d_63
+invoca 4 espadas que giran alrededor del usuario y causan da~o a los enemigos cercanos.\ncuesta 1 mp por uso
+summons 4 swords that spin around the user, dealing damage to nearby enemies.\ncosts 1 mp per use
+invoca 4 espadas que giram ao redor do usuario, causando dano aos inimigos proximos.
+
+item_d_64
+invoca una bola de fuego hacia el enemigo mas cercano, incendiandolo.\ncuesta 2 mp por uso
+summons a fireball towards the nearest enemy, setting it on fire.\ncosts 2 mp per use
+invoca uma bola de fogo em dire\0\6o ao inimigo mais proximo, incendiando-o.
+
+item_d_65
+invoca una torreta que ataca a los enemigos mas cercanos, puedes poner un maximo de 3.\ncuesta 2 mp por uso
+summons a turret that attacks the nearest enemies, you can put a maximum of 3.\ncosts 2 mp per use
+invoca uma torre que ataca os inimigos mais proximos, voc\2 pode colocar no maximo 3
+
+item_d_66
+medio de intercambio
+medium of exchange
+moeda de troca
+
+item_d_67
+teletransporta al usuario a la ubicacion eligida.\ncuesta 1 mp por uso
+teleports user to chosen location.\ncosts 1 mp per use
+teleporta o usuario para o local escolhido..\ncusta 1 mp por uso
+
+item_d_68
+invoca un dispositivo que explota al entrar en contacto con un enemigo, puedes poner un maximo de 3.\ncuesta 1 mp por uso
+summons a device that explodes on contact with an enemy, you can put a maximum of 3.\ncosts 1 mp per use
+invoca um dispositivo que explode ao entrar em contato com um inimigo, voc\2 pode colocar no maximo 3.\ncusta 1 mp por uso
+
+item_d_69
+invoca 3 dardos venenosos que buscan a los 3 enemigos mas cercanos, dandoles un efecto de acido.\ncuesta 3 mp por uso
+summons 3 poison darts that seek out the 3 closest enemies, giving them an acid effect.\ncosts 3 mp per use
+invoca 3 dardos envenenados que perseguem os 3 inimigos mais proximos, dando um efeito acido aos atingidos.\ncusta 3 mp por uso
+
+item_d_70
+genera un campo de fuerza que hace que se devuelvan los golpes a tus enemigos.\ncuesta 4 mp por uso
+generates a force field that strikes back at your enemies.\ncosts 4 mp per use
+gera um campo de for\0a que reflete os ataques aos seus inimigos.\ncusta 4 mp por uso
+
+item_d_71
+genera un campo de fuerza alrededor del usuario.\ncuesta 2 mp por uso
+generates a force field around the user.\ncosts 2 mp per use
+gera um campo de for\0a al redor do usuario que bloqueia o dano recebido.\ncusta 2 mp por uso
+
+item_d_72
+genera un campo de fuerza que te cura cuando recibes un golpe.\ncuesta 4 mp por uso
+generates a force field that heals you when hit.\ncosts 4 mp per use
+gera um campo de for\0a que te cura quando for atingido por ataques.\ncusta 4 mp por uso
+
+item_d_73
+invoca 3 flechas que buscan a los 3 enemigos mas cercanos.\ncuesta 1 mp por uso
+summons 3 arrows that seek out the 3 closest enemies.\ncosts 1 mp per use
+invoca 3 flechas que perseguem os 3 inimgos mais proximos.\ncusta 1 mp por uso
+
+item_d_74
+genera un efecto de curacion periodica en el usuario.\ncuesta 2 mp por uso
+generates a periodic healing effect on the user.\ncosts 2 mp per use
+gera um efeito de cura periodica no usuario.\ncusta 2 mp por uso
+
+item_d_75
+invoca a una zona de fuego que, despues de 1 segundo, hara da~o e incendiara a tus enemigos.\ncuesta 6 mp por uso
+summons a zone of fire that, after 1 second, will deal damage and set your enemies on fire.\ncosts 6 mp per use
+invoca uma zona de fogo que, depois de um segundo, causa dano e incendeia seus inimigos.\ncusta 6 mp por uso
+
+item_d_76
+invoca a un dragon que te acompa~ara en la batalla.\ncuesta 6 mp por uso
+summons a dragon to accompany you in battle.\ncosts 6 mp per use
+invoca um drag\6o que te acompanha na batalha.\ncusta 6 mp por uso
+
+item_d_77
+invoca a un ovni que te acompa~ara en la batalla.\ncuesta 6 mp por uso
+summons a UFO to accompany you in battle.\ncosts 6 mp per use
+invoca um ovni que te acompanha na batalha.\ncusta 6 mp por uso
+
+item_vendido
+vendido
+sold
+vendido
+
+item_comprado
+comprado
+bought
+comprado
+
+no gold
+oro insuficiente
+insufficient gold
+ouro insuficiente
+
+inventario lleno
+inventario lleno
+full inventory
+inventario lotado
+
+invite_team_es_lider
+el ya es lider de un equipo
+he is already the leader of a team
+ele ja \8 lider de um time
+
+invite_team_muchos
+muchos miembros en tu equipo
+many members in your team
+muitos membros na sua equipe
+
+conectando
+conectando
+connecting
+conectando
+
+cargando musica
+cargando musica
+load music
+carregando musica
+
+cargando sonidos
+cargando sonidos
+load sounds
+carregando sons
+
+cargando
+cargando
+loading
+carregando
+
+boton_config_skin
+apariencia
+skin
+skin
+
+boton_config_cerrar
+cerrar sesion
+log out
+deslogar
+
+boton_chat_player
+conversar
+chat
+chat
+
+boton_team_player
+invitar a equipo
+invite team
+convidar para a equipe
+
+boton_friend_player
+favorito
+favorite
+favorito
+
+cantidad_a_dropear
+cantidad
+amount
+quantidade
+
+chat_input
+mensaje
+message
+mensagem
+
+chat_input_a_quien
+para
+to
+para
+
+boton_aceptar_team
+aceptar
+accept
+aceitar
+
+boton_rechazar_team
+rechazar
+reject
+rejeitar
+
+boton_config_detalle
+detalles del jugador
+player details
+detalhes do jogador
+
+boton_item_detail_unequip
+desequipar
+unequip
+desequipar
+
+mostrar armadura
+mostrar armadura
+show armor
+mostrar armadura
+
+si
+si
+yes
+sim
+
+no
+no
+not
+n\6o
+
+boton_config_apuntar_auto
+ataque automatico
+auto attack
+ataque automatico
+
+boton_config_apuntar_joy
+apuntar con joystick
+aim with joystick
+apontar com joystick
+
+boton_config_camara
+camara suave
+soft camera
+camera suave
+
+boton_nombre_team
+te invita a su equipo
+invites you to his team
+convidou voc\2 para sua equipe
+
+nivel
+nivel
+level
+lvl
+
+xp total
+xp total
+total xp
+xp total
+
+xp para subir de nivel
+xp para subir de nivel
+xp to level up
+xp para subir de lvl
+
+vida maxima
+vida maxima
+maximum life
+vida maxima
+
+mana maximo
+mana maximo
+maximum mana
+mana maximo
+
+comprar
+comprar
+buy
+comprar
+
+monedas
+monedas
+coins
+moedas
+
+vender
+vender
+sell
+vender
+
+tirar
+tirar
+drop
+largar
+
+herrero
+herrero
+blacksmith
+ferreiro
+
+alquimista
+alquimista
+alchemist
+alquimista
+
+maestro
+maestro
+teacher
+mestre
+
+jose
+jose
+jose
+jose

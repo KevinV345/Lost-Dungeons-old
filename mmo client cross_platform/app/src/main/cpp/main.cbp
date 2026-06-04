@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="main" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Release">
+				<Option output="Lost Dungeons" prefix_auto="1" extension_auto="1" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+			<Add option="-DPC" />
+		</Compiler>
+		<Unit filename="adornos.h" />
+		<Unit filename="base.h" />
+		<Unit filename="carga_imagenes.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="colision.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="color.h" />
+		<Unit filename="defines.h" />
+		<Unit filename="efectos.h" />
+		<Unit filename="entity.h" />
+		<Unit filename="flecha.h" />
+		<Unit filename="gamepad.h" />
+		<Unit filename="habilidades.h" />
+		<Unit filename="img_piso.h" />
+		<Unit filename="includes.h" />
+		<Unit filename="interface_android.h" />
+		<Unit filename="item_names.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="items.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="letra_flotante.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="mapa.h" />
+		<Unit filename="misc_data.h" />
+		<Unit filename="native-lib.cpp" />
+		<Unit filename="npc.h" />
+		<Unit filename="particula.h" />
+		<Unit filename="pathFind2.hpp" />
+		<Unit filename="pio.h" />
+		<Unit filename="piojs.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="player.h" />
+		<Unit filename="punto_de_tp.h" />
+		<Unit filename="puntos_minimapa.h">
+			<Option target="&lt;{~None~}&gt;" />
+		</Unit>
+		<Unit filename="random.h" />
+		<Unit filename="raycast.h" />
+		<Unit filename="recurso importante.rc">
+			<Option compilerVar="WINDRES" />
+		</Unit>
+		<Unit filename="tutorial.h" />
+		<Unit filename="version.h" />
+		<Extensions>
+			<AutoVersioning>
+				<Scheme minor_max="10" build_max="0" rev_max="0" rev_rand_max="10" build_times_to_increment_minor="100" />
+				<Settings autoincrement="1" date_declarations="1" use_define="0" update_manifest="0" do_auto_increment="0" ask_to_increment="0" language="C++" svn="0" svn_directory="" header_path="version.h" />
+				<Changes_Log show_changes_editor="0" app_title="released version %M.%m.%b of %p" changeslog_path="ChangesLog.txt" />
+				<Code header_guard="VERSION_H" namespace="AutoVersion" prefix="" />
+			</AutoVersioning>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
